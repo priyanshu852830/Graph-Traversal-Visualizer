@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Graph Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+    <h1>Interactive Graph Traversal Visualizer</h1>
+</div>
+
+<div class="main-container">
+
+    <div class="left-panel">
+
+        <div class="controls">
+
+            <h3>Node Placement</h3>
+
+            <p id="currentMode">Current Mode: Wall</p>
+
+            <button id="sourceBtn">Place Source</button>
+            <button id="destBtn">Place Destination</button>
+            <button id="wallBtn">Place Wall</button>
+
+            <h3>Algorithms</h3>
+
+            <button id="runBtn">Run BFS</button>
+            <button id="dfsBtn">Run DFS</button>
+            <button id="dijkstraBtn">Run Dijkstra</button>
+            <button id="astarBtn">Run A*</button>
+            <button id="compareBtn">Compare Algorithms</button>
+
+            <hr>
+
+            <h3>Actions</h3>
+
+            <button id="mazeBtn">Generate Maze</button>
+            <button id="clearBtn">Clear Path</button>
+            <button id="resetBtn">Reset Grid</button>
+
+        </div>
+
+    </div>
+
+    <div class="center-panel">
+        <div id="grid"></div>
+    </div>
+
+    <div class="right-panel">
+
+    <div class="legend">
+
+            <h3>Legend</h3>
+
+            <p>🟢 Source</p>
+            <p>🔴 Destination</p>
+            <p>⚫ Wall</p>
+            <p>🟡 Path</p>
+            <p>🔵 BFS Visited</p>
+            <p>🟣 DFS Visited</p>
+            <p>🔵 Dijkstra Visited</p>
+            <p>🟠 A* Visited</p>
+
+        </div>
+
+        <div id="comparisonBox">
+            No comparison yet
+        </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
