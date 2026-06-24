@@ -2,8 +2,6 @@
 
 An interactive visualization tool for graph traversal and pathfinding algorithms.
 
-![Screenshot](screenshot.png)
-
 ## Live Demo
 https://priyanshu852830.github.io/Graph-Traversal-Visualizer/
 
@@ -29,3 +27,5 @@ https://priyanshu852830.github.io/Graph-Traversal-Visualizer/
 - Depth First Search (DFS)
 - Dijkstra's Algorithm
 - A* Search
+
+- ![Screenshot](screenshot.png)
