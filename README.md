@@ -2,6 +2,11 @@
 
 An interactive visualization tool for graph traversal and pathfinding algorithms.
 
+![Screenshot](screenshot.png)
+
+## Live Demo
+https://priyanshu852830.github.io/Graph-Traversal-Visualizer/
+
 ## Features
 
 - BFS Visualization
